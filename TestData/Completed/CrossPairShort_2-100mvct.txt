@@ -1,0 +1,18 @@
+2.4m, 2.4m, 3.2m, 3.2m
+Pair Open, Cross Pair Short, Cross Pair Short, Same Pair Short
+2.4m, 2.4m, 2.4m, 3.2m
+Pair Open, Cross Pair Short, Cross Pair Short, Same Pair Short
+9.6m, 9.6m, 9.6m, 8.8m
+Pair Open, Cross Pair Short, Pair Open, Same Pair Short
+8.8m, 9.6m, 9.6m, 8.8m
+Pair Open, Cross Pair Short, Pair Open, Same Pair Short
+12.8m, 12.8m, 12.0m, 12.8m
+Cross Pair Short, Pair Open, Pair Open, Same Pair Short
+12.8m, 12.8m, 12.8m, 12.8m
+Cross Pair Short, Pair Open, Pair Open, Same Pair Short
+13.6m, 12.8m, 12.8m, 13.6m
+Cross Pair Short, Pair Open, Pair Open, Same Pair Short
+95.2m, 97.6m, 96.0m, 95.2m
+Pair Open, Cross Pair Short, Cross Pair Short, Same Pair Short
+95.2m, 96.8m, 96.0m, 95.2m
+Pair Open, Cross Pair Short, Cross Pair Short, Same Pair Short

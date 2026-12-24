@@ -1,0 +1,15 @@
+{% extends "base_generic.html" %}
+
+{% block content %}
+
+<h1>Run packet gen</h1>
+
+<form action="packetgen" method="post">
+    {% csrf_token %}
+
+    {{form}}
+    
+    <input type="submit" value="Run">
+</form>
+
+{% endblock %}

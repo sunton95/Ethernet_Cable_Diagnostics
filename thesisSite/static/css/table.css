@@ -1,0 +1,9 @@
+table.thresholds {
+  table-layout: fixed;
+  width: 70%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+}

@@ -1,0 +1,5 @@
+10^-9 error rate on a decent quality ethernet cable, 1518bytes packet size
+  1 000 000 000 packets before error
+    65876 packets per second
+    4.2h for an error can this be correct?
+    Compare this error rate over time to what is present in the controller cabling

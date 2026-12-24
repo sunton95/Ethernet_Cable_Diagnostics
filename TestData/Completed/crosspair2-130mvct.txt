@@ -1,0 +1,28 @@
+0.0m, 0.0m, 0.0m, 0.0m
+Pair OK, Pair OK, Pair OK, Pair OK
+0.0m, 0.0m, 0.0m, 0.0m
+Pair OK, Pair OK, Pair OK, Pair OK
+4.0m, 0.0m, 4.0m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+7.2m, 0.0m, 7.2m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+10.4m, 0.0m, 10.4m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+0.0m, 13.6m, 13.6m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+16.8m, 0.0m, 16.97m, 0.0m
+Invalid Value, Pair OK, Cross Pair Short, Pair OK
+20.0m, 0.0m, 19.2m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+22.4m, 0.0m, 23.2m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+26.4m, 0.0m, 26.4m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+26.4m, 0.0m, 26.4m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+26.4m, 0.0m, 32.35m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+26.57m, 0.0m, 26.4m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK
+26.4m, 0.0m, 26.4m, 0.0m
+Cross Pair Short, Pair OK, Cross Pair Short, Pair OK

@@ -1,0 +1,137 @@
+{% extends "base_generic.html" %}
+
+{% block content %}
+
+<h1>PHY configuration</h1>
+
+
+<form action="settings" method="post">
+  {% csrf_token %}
+
+  <table>
+    <tr>
+      <th colspan="2">Test configuration</th>
+    </tr>
+    <tr>
+      <td>{{form_settings.channel_select.label}}</td>
+      <td>{{form_settings.channel_select}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.averaged_samples.label}}</td>
+      <td>{{form_settings.averaged_samples}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.detection_hysteresis.label}}</td>
+      <td>{{form_settings.detection_hysteresis}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.mode_select.label}}</td>
+      <td>{{form_settings.mode_select}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.measure_point.label}}</td>
+      <td>{{form_settings.measure_point}}</td>
+      <td>{{form_settings.length_units.label}}</td>
+      <td>{{form_settings.length_units}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.peak_select.label}}</td>
+      <td>{{form_settings.peak_select}}</td>
+      <td>{{form_settings.break_select.label}}</td>
+      <td>{{form_settings.break_select}}</td>
+    </tr>
+  </table>
+  
+  <table>
+    <tr>
+      <th colspan="2">Pulse width and amplitude</th>
+    </tr>
+    <tr>
+      <td>{{form_settings.pulse_width}}</td>
+      <td>{{form_settings.pulse_amplitude}}</td>
+    </tr>
+  </table>
+
+  <table class="thresholds">
+    <tr>
+      <th colspan="2">Same Pair Thresholds</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td>> 10m</td>
+      <td>10m - 50m</td>
+      <td>50m - 110m</td>
+      <td>110m - 140m</td>
+      <td>140m <</td>
+    </tr>
+    <tr>
+      <td>Positive</td>
+      <td>{{form_settings.same_positive_10m}}</td>
+      <td>{{form_settings.same_positive_10m_50m}}</td>
+      <td>{{form_settings.same_positive_50m_110m}}</td>
+      <td>{{form_settings.same_positive_110m_140m}}</td>
+      <td>{{form_settings.same_positive_140m}}</td>
+    </tr>
+    <tr>
+      <td>Negative</td>
+      <td>{{form_settings.same_negative_10m}}</td>
+      <td>{{form_settings.same_negative_10m_50m}}</td>
+      <td>{{form_settings.same_negative_50m_110m}}</td>
+      <td>{{form_settings.same_negative_110m_140m}}</td>
+      <td>{{form_settings.same_negative_140m}}</td>
+    </tr>
+    <tr>
+      <th colspan="2">Cross Pair Thresholds</th>
+    </tr>
+    <tr>
+      <td></td>
+      <td>> 30m</td>
+      <td>30m <</td>
+    </tr>
+    <tr>
+      <td>Positive</td>
+      <td>{{form_settings.cross_positive_under_30}}</td>
+      <td>{{form_settings.cross_positive_over_30}}</td>
+    </tr>
+    <tr>
+      <td>Negative</td>
+      <td>{{form_settings.cross_negative_under_30}}</td>
+      <td>{{form_settings.cross_negative_over_30}}</td>
+    </tr>
+  </table>
+
+  {{graph|safe}}
+
+  <table>
+    <tr>
+      <th colspan="2">Port Packet Generation</th>
+    </tr>
+    <tr>
+      <td>{{form_settings.crc_checker.label}}</td>
+      <td>{{form_settings.crc_checker}}</td>
+      <td>{{form_settings.packet_gen.label}}</td>
+      <td>{{form_settings.packet_gen}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.payload.label}}</td>
+      <td>{{form_settings.payload}}</td>
+      <td>{{form_settings.payload_length.label}}</td>
+      <td>{{form_settings.payload_length}}</td>
+    </tr>
+    <tr>
+      <td>{{form_settings.packet_burst.label}}</td>
+      <td>{{form_settings.packet_burst}}</td>
+    </tr>
+  </table>
+
+  <input type="submit" name="settings_form" value="Save">
+</form>
+
+<h1>Disable Link Pulses</h1>
+<form action= "settings" method="post">
+    {% csrf_token %}
+
+    <input type="submit" value="Save">
+</form>
+
+{% endblock %}

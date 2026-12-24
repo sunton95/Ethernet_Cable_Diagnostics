@@ -1,0 +1,71 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}"/>
+    <link rel="stylesheet" href="{% static 'css/table.css' %}"/>
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   </head>
+<body>
+  <div class="sidebar">
+      <ul class="nav-links">
+        <li>
+          <a href="{% url 'index' %}" class="active">
+            <i class='bx bx-grid-alt' ></i>
+            <span class="links_name">Diagnostics</span>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'packetgen' %}" class="active">
+            <i class='bx bx-pie-chart-alt-2' ></i>
+            <span class="links_name">Packet Generator</span>
+          </a>
+        </li>
+        <li>
+          <a href="{% url 'settings' %}" class="active">
+            <i class='bx bx-pie-chart-alt-2' ></i>
+            <span class="links_name">Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <p>Insert a notification here if the PHY is connected</p>
+      <div class="led led-red"></div>
+      <div class="led led-green"></div>
+
+  </div>
+
+  <section class="home-section">
+    <nav>
+      <div class="sidebar-button">
+        <i class='bx bx-menu sidebarBtn'></i>
+        <span class="dashboard">Diagnostics</span>
+      </div>
+    </nav>
+    <div class="home-content">
+      <div class="sales-boxes">
+        <div class="recent-sales box">
+          {% block content %}{% endblock %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+   let sidebar = document.querySelector(".sidebar");
+let sidebarBtn = document.querySelector(".sidebarBtn");
+sidebarBtn.onclick = function() {
+  sidebar.classList.toggle("active");
+  if(sidebar.classList.contains("active")){
+  sidebarBtn.classList.replace("bx-menu" ,"bx-menu-alt-right");
+}else
+  sidebarBtn.classList.replace("bx-menu-alt-right", "bx-menu");
+}
+ </script>
+
+</body>
+</html>
+

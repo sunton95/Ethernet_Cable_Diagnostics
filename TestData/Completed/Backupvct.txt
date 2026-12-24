@@ -1,0 +1,74 @@
+0.8m, 0.8m, 0.8m, 0.8m
+Pair Open, Pair Open, Pair Open, Pair Open
+0.8m, 1.6m, 0.8m, 0.8m
+Pair Open, Pair Open, Pair Open, Pair Open
+2.4m, 2.4m, 2.4m, 2.4m
+Pair Open, Cross Pair Short, Cross Pair Short, Same Pair Short
+8.8m, 1.6m, 4.0m, 2.4m
+Pair Open, Cross Pair Short, Same Pair Short, Pair Open
+0.0m, 1.6m, 1.6m, 0.0m
+Pair OK, Cross Pair Short, Pair Open, Pair Open
+0.0m, 0.0m, 0.0m, 0.0m
+Pair OK, Pair Open, Pair OK, Pair Open
+655.35m, 655.35m, 655.35m, 655.35m
+Pair Busy, Pair Busy, Pair Busy, Pair Busy
+2.4m, 0.0m, 0.0m, 0.0m
+Pair Open, Pair Open, Cross Pair Short, Pair Open
+0.0m, 1.6m, 1.6m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair Open
+0.0m, 0.0m, 0.0m, 0.0m
+Pair OK, Pair Open, Pair OK, Pair Open
+0.0m, 0.8m, 0.0m, 0.8m
+Pair OK, Pair Open, Pair OK, Pair Open
+0.0m, 0.8m, 0.0m, 0.8m
+Pair OK, Pair Open, Pair OK, Pair Open
+0.0m, 1.6m, 2.4m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+0.0m, 1.6m, 2.4m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+0.0m, 7.2m, 8.0m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+0.0m, 7.2m, 0.0m, 0.0m
+Pair OK, Cross Pair Short, Pair OK, Pair OK
+0.0m, 7.2m, 0.0m, 0.0m
+Pair OK, Cross Pair Short, Pair OK, Pair OK
+0.0m, 0.8m, 0.0m, 0.8m
+Pair OK, Pair Open, Pair OK, Pair Open
+0.0m, 0.0m, 0.0m, 0.0m
+Pair OK, Pair OK, Pair OK, Pair OK
+0.0m, 3.2m, 0.0m, 0.0m
+Pair OK, Pair Open, Pair OK, Pair OK
+0.0m, 1.6m, 1.6m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+0.0m, 1.6m, 1.6m, 0.0m
+Pair OK, Cross Pair Short, Cross Pair Short, Pair OK
+0.0m, 1.6m, 2.4m, 0.0m
+Pair OK, Cross Pair Short, Pair Open, Pair OK
+0.0m, 1.6m, 0.0m, 0.0m
+Pair OK, Cross Pair Short, Pair OK, Pair OK
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+0.0m, 3.2m, 0.8m, 0.8m
+Pair OK, Same Pair Short, Pair Open, Pair Open
+0.0m, 3.2m, 0.8m, 0.8m
+Pair OK, Same Pair Short, Pair Open, Pair Open
+3.2m, 3.2m, 0.8m, 0.8m
+Same Pair Short, Cross Pair Short, Pair Open, Pair Open
+0.0m, 0.0m, 0.8m, 0.8m
+Pair OK, Pair OK, Pair Open, Pair Open
+2.4m, 3.2m, 0.8m, 0.8m
+Same Pair Short, Same Pair Short, Pair Open, Pair Open
+3.2m, 3.2m, 0.8m, 0.8m
+Same Pair Short, Same Pair Short, Pair Open, Pair Open
+3.2m, 0.0m, 0.8m, 0.8m
+Same Pair Short, Pair OK, Pair Open, Pair Open

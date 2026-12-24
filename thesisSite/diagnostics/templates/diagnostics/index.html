@@ -1,0 +1,113 @@
+{% extends "base_generic.html" %}
+
+{% block content %}
+
+<h1>Run quick test</h1>
+<form action= "." method="post">
+    {% csrf_token %}
+
+    {{form}}
+    
+    <input type="submit" value="Save">
+</form>
+
+<h1>Results from test</h1>
+<table>
+  <tr>
+    <th>Listen to</th>
+    <th>Same Channel</th>
+    <th>Channel 0</th>
+    <th>Channel 1</th>
+    <th>Channel 2</th>
+    <th>Channel 3</th>
+  </tr>
+  <tr>
+    <td>Channel 0</td> 
+    {% for test in result.channel_0 %}
+      <td>{{ test }}</td> 
+    {% endfor %}
+  </tr>
+  <tr>
+    <td>Channel 1</td> 
+    {% for test in result.channel_1 %}
+      <td>{{ test }}</td> 
+    {% endfor %}
+  </tr>
+  <tr>
+    <td>Channel 2</td> 
+    {% for test in result.channel_2 %}
+      <td>{{ test }}</td> 
+    {% endfor %}
+  </tr>
+  <tr>
+    <td>Channel 3</td> 
+    {% for test in result.channel_3 %}
+      <td>{{ test }}</td> 
+    {% endfor %}
+  </tr>  
+</table>
+
+{% if VCT_result %}
+  <h1>VCT</h1>
+  <table>
+    <tr>
+      <th>Channel 0</th>
+      <th>Channel 1</th>
+      <th>Channel 2</th>
+      <th>Channel 3</th>
+    </tr>
+    <tr>
+      <th>{{VCT_result.length_0}}</th>
+      <th>{{VCT_result.length_1}}</th>
+      <th>{{VCT_result.length_2}}</th>
+      <th>{{VCT_result.length_3}}</th>
+    </tr>
+    <tr>
+    {% for res in VCT_result.faults %}
+      <td>{{ res }}</td> 
+    {% endfor %}
+    </tr>
+  </table>
+  {% else %}
+    <h1>VCT</h1>
+{% endif %}
+
+{% if skew_polarity_result.valid == 1 %}
+  <h1>VCT</h1>
+  <table>
+    <tr>
+      <th>Channel 0</th>
+      <th>Channel 1</th>
+      <th>Channel 2</th>
+      <th>Channel 3</th>
+    </tr>
+    <tr>
+      <th>{{skew_polarity_result.skew_0}}</th>
+      <th>{{skew_polarity_result.skew_1}}</th>
+      <th>{{skew_polarity_result.skew_2}}</th>
+      <th>{{skew_polarity_result.skew_3}}</th>
+    </tr>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+    <tr>
+      <th>{{skew_polarity_result.pol_0}}</th>
+      <th>{{skew_polarity_result.pol_1}}</th>
+      <th>{{skew_polarity_result.pol_2}}</th>
+      <th>{{skew_polarity_result.pol_3}}</th>
+    </tr>
+    <tr>
+      <th>{{skew_polarity_result.AB_crossover}}</th>
+      <th>{{skew_polarity_result.CD_crossover}}</th>
+    </tr>
+  </table>
+  {% else %}
+    <h1>Skew Polarity</h1>
+{% endif %}
+
+
+
+{% endblock %}

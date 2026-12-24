@@ -1,0 +1,24 @@
+1.6m, 0.8m, 0.8m, 0.8m
+Pair Open, Pair Open, Pair Open, Pair Open
+2.4m, 2.4m, 2.4m, 2.4m
+Pair Open, Pair Open, Pair Open, Pair Open
+5.6m, 5.6m, 5.6m, 5.6m
+Pair Open, Pair Open, Pair Open, Pair Open
+8.8m, 8.8m, 8.8m, 9.6m
+Pair Open, Pair Open, Pair Open, Pair Open
+12.8m, 12.8m, 12.8m, 12.8m
+Pair Open, Pair Open, Pair Open, Pair Open
+16.0m, 16.8m, 16.8m, 16.0m
+Pair Open, Pair Open, Pair Open, Pair Open
+19.2m, 19.2m, 19.2m, 19.2m
+Pair Open, Pair Open, Pair Open, Pair Open
+21.6m, 22.4m, 22.4m, 22.4m
+Pair Open, Pair Open, Pair Open, Pair Open
+24.8m, 25.6m, 25.6m, 25.6m
+Pair Open, Pair Open, Pair Open, Pair Open
+28.0m, 28.8m, 28.8m, 28.8m
+Pair Open, Pair Open, Pair Open, Pair Open
+94.4m, 97.6m, 96.0m, 95.2m
+Pair Open, Pair Open, Pair Open, Pair Open
+122.4m, 124.8m, 124.8m, 122.4m
+Pair Open, Pair Open, Pair Open, Pair Open
